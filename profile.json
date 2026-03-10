@@ -1,0 +1,100 @@
+{
+    "AAA": {
+        "workout_days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday"
+        ],
+        "rest_days": [
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+        ],
+        "workout_time": "2",
+        "daily_streak": 1,
+        "weekly_streak": 1,
+        "workout_history": [
+            "2026-02-19"
+        ]
+    },
+    "bbb": {
+        "name": "bbb",
+        "workout_days": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+        ],
+        "rest_days": [
+            "Monday",
+            "Sunday"
+        ],
+        "workout_time": "2rr",
+        "daily_streak": 4,
+        "last_workout_date": "2026-03-07",
+        "workout_history": [
+            {
+                "date": "2026-02-19",
+                "day": "Thursday",
+                "workout": "Situps",
+                "reps": "25"
+            },
+            {
+                "date": "2026-02-21",
+                "day": "Saturday",
+                "workout": "squats",
+                "reps": "20"
+            },
+            {
+                "date": "2026-03-06",
+                "day": "Friday",
+                "workout": "Bench press",
+                "reps": "4"
+            },
+            {
+                "date": "2026-03-07",
+                "day": "Saturday",
+                "workout": "Leg Press",
+                "reps": "4 sets/70kg"
+            }
+        ]
+    },
+    "aa": {
+        "name": "aa",
+        "workout_days": [
+            "Monday",
+            "Wednesday",
+            "Thursday"
+        ],
+        "rest_days": [
+            "Tuesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+        ],
+        "workout_time": "",
+        "daily_streak": 0,
+        "weekly_streak": 0,
+        "workout_history": []
+    },
+    "Sam": {
+        "name": "Sam",
+        "workout_days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Sunday"
+        ],
+        "rest_days": [
+            "Thursday",
+            "Saturday"
+        ],
+        "workout_time": "7 AM",
+        "daily_streak": 0,
+        "last_workout_date": "",
+        "workout_history": []
+    }
+}
